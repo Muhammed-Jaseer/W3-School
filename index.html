@@ -1,0 +1,1719 @@
+<html>
+<head>
+<meta charset="UTF-8">
+  <title>Rounded Search Box</title>
+
+
+<title>W3 School</title>
+<style>
+
+ul{
+list-style-type:none;
+margin:0;
+padding: 0;
+overflow: hidden;
+background-color:#262626;
+}
+
+li{
+color:white;
+float:left;
+}
+
+li a{
+display:block;
+color:white;
+text-align:center;
+padding:14px 16px;
+text-decoration:none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+
+.left{
+width:50%;
+text-align:center;
+font-size:30px;
+}
+
+.htmlparent{
+display:flex;
+background-color:lightcyan;
+height:550px;
+}
+
+.But1{
+padding:10px;
+background-color:#00cc7a;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+cursor:pointer;
+}
+
+.But2{
+padding:10px;
+background-color:Lightyellow;
+color:black;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.But3{
+padding:10px;
+background-color:#262626;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.But4{
+padding:10px;
+background-color:Pink;
+color:black;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+body{
+
+margin:0px;
+font-family:tahoma;
+}
+
+.rightbox{
+background-color:#e7e9eb;
+width:600px;
+padding:50px;
+height:350px;
+margin-top:30px;
+font-size:15px;
+}
+
+.inbox{
+width:550px;
+background-color:white;
+border-left:4px solid #00cc7a;
+font-size:15px;
+padding:8px;
+height:250px;
+}
+
+.rightbut{
+background-color:#00cc7a;
+margin-top:5px;
+color:white;
+border-radius:60px;
+font-size:15px;
+padding:10px;
+width:200px;
+border:0;
+cursor:pointer;
+}
+
+
+.cssleft{
+width:50%;
+text-align:center;
+font-size:30px;
+}
+
+.cssparent{
+display:flex;
+height:550px;
+}
+
+.cssbut1{
+padding:10px;
+background-color:#00cc7a;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+cursor:pointer;
+}
+
+.cssbut2{
+padding:10px;
+background-color:Lightyellow;
+color:black;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.cssbut3{
+padding:10px;
+background-color:#262626;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.cssbut4{
+padding:10px;
+background-color:Pink;
+color:black;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+body{
+
+margin:0px;
+}
+
+.cssrightbox{
+background-color:#e7e9eb;
+width:600px;
+padding:50px;
+height:350px;
+margin-top:30px;
+font-size:15px;
+}
+
+.cssinbox{
+width:550px;
+background-color:white;
+border-left:4px solid #00cc7a;
+font-size:15px;
+padding:8px;
+height:250px;
+}
+
+.cssrightbut{
+background-color:#00cc7a;
+margin-top:25px;
+color:white;
+border-radius:60px;
+font-size:15px;
+padding:10px;
+width:200px;
+border:0;
+cursor:pointer;
+}
+
+.javaleft{
+width:50%;
+text-align:center;
+font-size:30px;
+color:white;
+}
+
+.javaparent{
+display:flex;
+background-color:#262626;
+height:550px;
+}
+
+.javabut1{
+padding:10px;
+background-color:#00cc7a;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+cursor:pointer;
+}
+
+.javabut2{
+padding:10px;
+background-color:Lightyellow;
+color:bdarkblue;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.javabut3{
+padding:10px;
+background-color:black;
+color:white;
+font-size:18px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.javabut4{
+padding:10px;
+background-color:Pink;
+color:black;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+body{
+margin:0px;
+}
+
+.javarightbox{
+background-color:#e7e9eb;
+width:600px;
+padding:50px;
+height:350px;
+margin-top:30px;
+font-size:15px;
+}
+
+.javainbox{
+width:550px;
+background-color:white;
+border-left:4px solid #00cc7a;
+font-size:15px;
+padding:8px;
+height:250px;
+}
+
+.javarightbut{
+background-color:#00cc7a;
+margin-top:60px;
+color:white;
+border-radius:60px;
+font-size:15px;
+padding:10px;
+width:200px;
+border:0;
+cursor:pointer;
+}
+
+
+.pythonleft{
+width:50%;
+text-align:center;
+font-size:30px;
+}
+
+.pythonparent{
+display:flex;
+background-color:#cccccc;
+height:550px;
+}
+
+.pythonbut1{
+padding:10px;
+background-color:#00cc7a;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+cursor:pointer;
+}
+
+.pythonbut2{
+padding:10px;
+background-color:Lightyellow;
+color:black;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.pythonbut3{
+padding:10px;
+background-color:#262626;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.pythonbut4{
+padding:10px;
+background-color:Pink;
+color:black;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+body{
+background-color:lightyellow;
+margin:0px;
+}
+
+.pythonrightbox{
+background-color:#e7e9eb;
+width:600px;
+padding:50px;
+height:350px;
+margin-top:30px;
+font-size:15px;
+}
+
+.pythoninbox{
+width:550px;
+background-color:white;
+border-left:4px solid #00cc7a;
+font-size:15px;
+padding:8px;
+height:250px;
+}
+
+.pythonrightbut{
+background-color:#00cc7a;
+margin-top:190px;
+color:white;
+border-radius:60px;
+font-size:15px;
+padding:10px;
+width:200px;
+border:0;
+cursor:pointer;
+}
+
+
+.sqlleft{
+width:50%;
+text-align:center;
+font-size:30px;
+}
+
+.sqlparent{
+display:flex;
+background-color:lightblue;
+height:550px;
+}
+
+.sqlbut1{
+padding:10px;
+background-color:#00cc7a;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+cursor:pointer;
+}
+
+.sqlbut2{
+padding:10px;
+background-color:Lightyellow;
+color:black;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.sqlbut3{
+padding:10px;
+background-color:#262626;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+.sqlbut4{
+padding:10px;
+background-color:Pink;
+color:black;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+body{
+margin:0px;
+}
+
+.sqlrightbox{
+background-color:#e7e9eb;
+width:600px;
+padding:50px;
+height:350px;
+margin-top:30px;
+font-size:15px;
+}
+
+.sqlinbox{
+width:550px;
+background-color:white;
+border-left:4px solid #00cc7a;
+font-size:15px;
+padding:8px;
+height:250px;
+}
+
+.sqlrightbut{
+background-color:#00cc7a;
+margin-top:200px;
+color:white;
+border-radius:60px;
+font-size:15px;
+padding:10px;
+width:200px;
+border:0;
+cursor:pointer;
+}
+
+.parentunder{
+background-color:#29293d;
+}
+
+.under1{
+text-align:center;
+width:100%;
+font-size:15px;
+margin-top:0px;
+display:flex;
+align-items:center;
+justify-content:center;
+
+}
+
+.php{
+background-color:#ff99bb;
+width:600px;
+height:250px;
+margin-left:30px;
+margin-top:80px;
+border-radius:10px;
+}
+
+
+.phpbut{
+padding:10px;
+background-color:#29293d;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+
+.jquery{
+background-color:lightyellow;
+width:600px;
+height:250px;
+margin-left:30px;
+margin-top:80px;
+border-radius:10px;
+padd
+}
+
+
+.jquerybut{
+padding:10px;
+background-color:#29293d;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+
+
+
+.under2{
+text-align:center;
+width:100%;
+align-items:center;
+justify-content:center;
+font-size:15px;
+margin-top:0px;
+display:flex;
+
+}
+
+.java{
+background-color:#ffffcc;
+width:600px;
+height:250px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+}
+
+
+.javabut{
+padding:10px;
+background-color:#29293d;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+
+.cpp{
+background-color:lightcyan;
+width:600px;
+height:250px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+padd
+}
+
+
+.cppbut{
+padding:10px;
+background-color:#29293d;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+
+
+.under3{
+text-align:center;
+align-items:center;
+justify-content:center;
+width:100%;
+font-size:15px;
+margin-top:0px;
+display:flex;
+margin-bottom:px;
+}
+
+.w3{
+background-color:lightblue;
+width:600px;
+height:250px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+}
+
+
+.w3but{
+padding:10px;
+background-color:#29293d;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+
+.bootstrap{
+background-color:#e0e0eb;
+width:600px;
+height:250px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+padd
+}
+
+
+.bootstrapbut{
+padding:10px;
+background-color:#29293d;
+color:white;
+font-size:20px;
+border-radius:50px;
+border:0px;
+width:200px;
+margin-top:24px;
+cursor:pointer;
+}
+
+
+
+.under4{
+text-align:center;
+width:100%;
+align-items:center;
+justify-content:center;
+font-size:15px;
+margin-top:0px;
+display:flex;
+margin-bottom:px;
+}
+
+.c{
+background-color:pink;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+cursor:pointer;
+display:flex;
+}
+
+
+
+.chash{
+background-color:lightyellow;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+cursor:pointer;
+text-align:center;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.under5{
+text-align:center;
+width:100%;
+font-size:15px;
+margin-top:0px;
+display:flex;
+align-items:center;
+justify-content:center;
+margin-bottom:px;
+
+}
+
+.r{
+background-color:#e0e0eb;
+width:600px;
+height:150px;
+margin-left:30px;
+cursor:pointer;
+margin-top:50px;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.kotlin{
+background-color:lightcyan;
+width:600px;
+height:150px;
+cursor:pointer;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+text-align:center;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.node{
+background-color:lightblue;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+cursor:pointer;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.react{
+background-color:pink;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+text-align:center;
+cursor:pointer;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.under6{
+text-align:center;
+width:100%;
+font-size:20px;
+margin-top:0px;
+display:flex;
+margin-bottom:px;
+font-size:15px;
+}
+
+.json{
+background-color:lightyellow;
+width:600px;
+height:150px;
+margin-left:30px;
+cursor:pointer;
+margin-top:50px;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.vue{
+background-color:#e0e0eb;
+width:600px;
+height:150px;
+cursor:pointer;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+text-align:center;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.mysql{
+background-color:lightcyan;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+cursor:pointer;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.xml{
+background-color:lightblue;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+text-align:center;
+cursor:pointer;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.under7{
+text-align:center;
+width:100%;
+font-size:15px;
+margin-top:0px;
+display:flex;
+align-items:center;
+justify-content:center;
+margin-bottom:px;
+}
+
+.sass{
+background-color:pink;
+width:600px;
+height:150px;
+margin-left:30px;
+cursor:pointer;
+margin-top:50px;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.icons{
+background-color:lightyellow;
+width:600px;
+height:150px;
+cursor:pointer;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+text-align:center;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.rwd{
+background-color:#e0e0eb;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+cursor:pointer;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.graphics{
+background-color:lightcyan;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+text-align:center;
+cursor:pointer;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.under8{
+text-align:center;
+width:100%;
+font-size:15px;
+margin-top:0px;
+display:flex;
+align-items:center;
+justify-content:center;
+margin-bottom:px;
+}
+
+.svg{
+background-color:lightblue;
+width:600px;
+height:150px;
+margin-left:30px;
+cursor:pointer;
+margin-top:50px;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.canvas{
+background-color:pink;
+width:600px;
+height:150px;
+cursor:pointer;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+text-align:center;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.raspberrypi{
+background-color:lightyellow;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+cursor:pointer;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.cybersecurity{
+background-color:#e0e0eb;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+text-align:center;
+cursor:pointer;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+
+
+.excel{
+background-color:lightblue;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+cursor:pointer;
+display:flex;
+}
+
+
+
+.dsa{
+background-color:lightyellow;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+cursor:pointer;
+text-align:center;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+.ml{
+background-color:pink;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+cursor:pointer;
+display:flex;
+}
+
+
+
+.ai{
+background-color:#e0e0eb;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+cursor:pointer;
+text-align:center;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+
+
+.introduction{
+background-color:lightcyan;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+justify-content: center;
+align-items: center;
+cursor:pointer;
+display:flex;
+}
+
+
+
+.bash{
+background-color:lightblue;
+width:600px;
+height:150px;
+margin-left:30px;
+margin-top:50px;
+border-radius:10px;
+cursor:pointer;
+text-align:center;
+justify-content: center;
+align-items: center;
+display:flex;
+}
+
+
+.parentlast1{
+display:flex;
+justify-content:center;
+font-size:15px;
+}
+
+
+.parentlast2{
+display:flex;
+justify-content:center;
+font-size:15px;
+}
+
+.parentlast3{
+display:flex;
+justify-content:center;
+font-size:15px;
+}
+
+
+
+.main{
+  background-color: #262626;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 450px;
+
+}
+
+
+.search-container {
+display: flex;
+border-radius: 999px;
+overflow: hidden;
+width: 400px;
+box-shadow: 0 0 5px rgba(0,0,0,0.2);
+margin-top:25px;
+}
+.search-container input{
+ flex: 1;
+ border: none;
+ padding: 12px 20px;
+ font-size: 16px;
+ outline: none;
+
+}
+.search-container button{
+background-color: #04AA6D;
+border: none;
+color: white;
+padding: 0 20px;
+cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+.main h1{
+font-size:75px;
+margin:0;
+}
+
+.main p1{
+font-size:22px;
+margin:0;
+color:#ffff66;
+}
+
+.main p2{
+margin-top:30px;
+font-size:25px;
+cursor:pointer;
+}
+</style>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+
+<body>
+
+
+<ul>
+<li><a href="https://www.w3schools.com/html/default.asp">HTML</a></li>
+<li><a href="https://www.w3schools.com/css/default.asp">CSS</a></li>
+<li><a href="https://www.w3schools.com/js/default.asp">JAVASCRIPT</a></li>
+<li><a href="https://www.w3schools.com/sql/default.asp">SQL</a></li>
+<li><a href="https://www.w3schools.com/python/default.asp">PYTHON</a></li>
+<li><a href="https://www.w3schools.com/java/default.asp">JAVA</a></li>
+<li><a href="https://www.w3schools.com/php/default.asp">PHP</a></li>
+<li><a href="https://www.w3schools.com/howto/default.asp">HOW TO</a></li>
+<li><a href="https://www.w3schools.com/w3css/default.asp">W3.CSS</a></li>
+<li><a href="https://www.w3schools.com/c/index.php">C</a></li>
+<li><a href="https://www.w3schools.com/cpp/default.asp">C++</a></li>
+<li><a href="https://www.w3schools.com/cs/index.php">C#</a></li>
+<li><a href="https://www.w3schools.com/bootstrap/bootstrap_ver.asp">BOOTSTRAP</a></li>
+<li><a href="https://www.w3schools.com/react/default.asp">REACT</a></li>
+<li><a href="https://www.w3schools.com/mysql/default.asp">MYSQL</a></li>
+<li><a href="https://www.w3schools.com/jquery/default.asp">JQUERY</a></li>
+</ul>
+
+<div class="main">
+<h1>Learn to code</h1>
+<p1><b>With the world's largest web developer site</b>.</p1>
+<div class="search-container">
+<input type="text" placeholder="Search our  tutorials,e.g.HTML "/>
+<button type="submit">
+<i class="fas fa-search"></i>
+
+</button>
+</div>
+<p2><u><b>Not Sure Where To Begin?</b></u></p2>
+</div>
+
+
+
+
+
+</div>
+</div>
+
+
+<div class="htmlparent">
+
+<div class="Left">
+<h1><b>HTML</b></h1>
+<p>The language for building web pages</p>
+
+<button class="But1">Learn HTML</button></br>
+<button class="But2">Video Tutorial</button></br>
+<button class="But3">HTML Reference</button></br>
+<button class="But4">Get Certified</button></br>
+
+
+</div>
+
+<div class="rightbox">
+<h1>HTML Example</h1>
+<div class="inbox">
+<pre>
+&lt;html&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;HTML Tutorial&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;h1&gt;This is a heading&lt;/h1&gt;
+&lt;p&gt;This is a paragraph.&lt;/p&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+<button class="rightbut">Try it Yourself</button>
+</div>
+</div>
+
+
+
+</div>
+
+
+<div class="cssparent">
+
+<div class="Left">
+<h1><b>CSS</b></h1>
+<p>The language for styling web pages</p>
+
+<button class="cssbut1">Learn CSS</button></br>
+<button class="cssbut3">CSS Reference</button></br>
+<button class="cssbut4">Get Certified</button></br>
+
+
+</div>
+
+<div class="cssrightbox">
+<h1>CSS Example</h1>
+<div class="cssinbox">
+<pre>
+body {
+  background-color: lightblue;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  font-family: verdana;
+}
+</pre>
+<button class="cssrightbut">Try it Yourself</button>
+</div>
+
+</div>
+</div>
+
+<div class="javaparent">
+
+<div class="javaLeft">
+<h1><b>JavaScript</b></h1>
+<p>The language for programming web pages</p>
+
+<button class="javabut1">Learn JavaScript</button></br>
+<button class="javabut3">JavaScript Reference</button></br>
+<button class="javabut4">Get Certified</button></br>
+
+
+</div>
+
+<div class="javarightbox">
+<h1>JavaScript Example</h1>
+<div class="javainbox">
+<pre>
+&lt;button onclick="myFunction()"&gt;Click Me &lt;/button&gt;
+
+
+&lt;script&gt;
+function myFunction() {
+  let x = document.getElementById("demo");
+  x.style.fontSize = "25px";
+  x.style.color = "red";
+}
+&lt;/script&gt;
+</pre>
+<button class="javarightbut">Try it Yourself</button>
+</div>
+
+</div>
+</div>
+
+<div class="pythonparent">
+
+<div class="pythonLeft">
+<h1><b>Python</b></h1>
+<p>A popular programming language</p>
+
+<button class="pythonbut1">Learn Python</button></br>
+<button class="pythonbut3">Python Reference</button></br>
+<button class="pythonbut4">Get Certified</button></br>
+
+
+</div>
+
+<div class="pythonrightbox">
+<h1>Python Example</h1>
+<div class="pythoninbox">
+<pre>
+if 5 > 2:
+  print("Five is greater than two!")
+
+</pre>
+<button class="pythonrightbut">Try it Yourself</button>
+</div>
+
+</div>
+</div>
+
+<div class="sqlparent">
+
+<div class="sqlLeft">
+<h1><b>SQL</b></h1>
+<p>A language for accessing databases</p>
+
+<button class="sqlbut1">Learn SQL</button></br>
+<button class="pythonbut3">SQL Reference</button></br>
+<button class="pythonbut4">Get Certified</button></br>
+
+
+</div>
+
+<div class="sqlrightbox">
+<h1>SQL Example:</h1>
+<div class="sqlinbox">
+<pre>
+SELECT * FROM Customers
+WHERE Country='Mexico';
+</pre>
+<button class="sqlrightbut">Try it Yourself</button>
+</div>
+
+</div>
+</div>
+
+
+<div class="parentunder">
+
+<div class="under1">
+
+
+<div class="php">
+<h1>PHP</h1>
+<p>A web server programming language</p>
+<button class="phpbut">Learn PHP</button>
+
+</div>
+
+<div class="jquery">
+<h1>jQuery</h1>
+<p>A JS library for developing web pages</p>
+<button class="jquerybut">Learn jQuery</button>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+<div class="under2">
+
+
+<div class="java">
+<h1>Java</h1>
+<p>A programming language</p>
+<button class="javabut">Learn Java</button>
+
+</div>
+
+<div class="cpp">
+<h1>C++</h1>
+<p>A programming language</p>
+<button class="cppbut">Learn C++</button>
+
+</div>
+
+</div>
+
+<div class="under3">
+
+
+<div class="w3">
+<h1>W3.CSS</h1>
+<p>A CSS framework for faster and better responsive web pages</p>
+<button class="w3but">Learn W3.CSS</button>
+
+</div>
+
+<div class="bootstrap">
+<h1>Bootstrap</h1>
+<p>A CSS framework for designing better web pages</p>
+<button class="bootstrapbut">Learn Bootstrap</button>
+
+</div>
+
+</div>
+
+
+<div class="under4">
+
+
+<div class="c">
+<h1>C</h1>
+
+</div>
+
+<div class="chash">
+<h1>C#</h1>
+</div>
+</div>
+
+
+
+
+
+<div class="under5">
+
+
+<div class="r">
+<h1>R</h1>
+
+</div>
+
+<div class="kotlin">
+<h1>Kotlin</h1>
+</div>
+
+
+
+<div class="node">
+<h1>Node.js</h1>
+
+</div>
+
+<div class="react">
+<h1>React</h1>
+</div>
+
+</div>
+
+
+
+<div class="under6">
+
+
+<div class="json">
+<h1>JSON</h1>
+
+</div>
+
+<div class="vue">
+<h1>Vue</h1>
+</div>
+
+
+
+<div class="mysql">
+<h1>MySql</h1>
+
+</div>
+
+<div class="xml">
+<h1>XML</h1>
+</div>
+
+</div>
+
+<div class="under7">
+
+
+<div class="sass">
+<h1>Sass</h1>
+
+</div>
+
+<div class="icons">
+<h1>Icons</h1>
+</div>
+
+
+
+<div class="rwd">
+<h1>RWD</h1>
+
+</div>
+
+<div class="graphics">
+<h1>Graphics</h1>
+</div>
+
+</div>
+
+
+
+<div class="under8">
+
+
+<div class="svg">
+<h1>SVG</h1>
+
+</div>
+
+<div class="canvas">
+<h1>Canvas</h1>
+</div>
+
+
+
+<div class="raspberrypi">
+<h1>Raspberry Pi</h1>
+
+</div>
+
+<div class="cybersecurity">
+<h1>Cyber Security</h1>
+</div>
+
+</div>
+
+
+
+<div class="parentlast1">
+
+	<div class="excel">
+	<h1>Excel</h1>
+	</div>
+
+	<div class="dsa">
+	<h1>DSA-Data Structures and Algorithms</h1>
+	</div>
+
+</div>
+
+<div class="parentlast2">
+
+
+	<div class="ml">
+	<h1>Machine Learning</h1>
+	</div>
+
+	<div class="ai">
+	<h1>Artificial Intelligence</h1>
+	</div>
+</div>
+
+
+<div class="parentlast3">
+
+	<div class="introduction">
+	<h1>Introduction to Programming</h1>
+	</div>
+
+	<div class="bash">
+	<h1>Bash</h1>
+	</div>
+
+</div>
+
+
+</body>
+</html>
